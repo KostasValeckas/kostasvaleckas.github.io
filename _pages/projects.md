@@ -80,11 +80,66 @@ Cyberinfrastructure for Astronomy IX], Paper 14155–15 (2026).
 
 **My Contribution**: I have contributed to the maintenance of the grizli and msaexp packages by using AI-driven tools for writing documentation and other minor code maintenance tasks. 
 
-**Code**: 
+**Code**:
+
 - grizli: <https://github.com/gbrammer/grizli> 
 - msaexp: <https://github.com/gbrammer/msaexp> 
 
 ------
+
+<br><br>
+
+
+# Toolbox
+------
+
+I have experience with the following programming languages, tools and platforms:
+
+**Programming languages:**
+
+* Python 3
+* C
+* C++
+* C#
+* F#
+* RISC-V assembly
+* Bash
+* SQL
+
+**Markup and documentation:**
+
+* HTML
+* Markdown
+* Read the Docs
+
+**Frameworks and databases:**
+
+* .NET
+* PostgreSQL
+
+**Developer tools:**
+
+* VS Code
+* Git (including GitHub and GitLab)
+* Black (Python code formatter)
+* Valgrind
+* LLM coding agents (Claude Code, GitHub Copilot)
+* Docker
+
+**Operating systems:**
+
+* Red Hat Enterprise Linux
+* Ubuntu Linux
+* Fedora Linux
+* Debian Linux
+* Kali Linux
+* Windows
+* macOS
+
+**IT security:**
+
+* Netcat
+* Hydra
 
 <br><br>
 
