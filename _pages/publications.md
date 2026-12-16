@@ -17,10 +17,15 @@ nav_order: 2
 - **Introducing the data-reduction pipeline for the Nordic Optical Telescope Transient Explorer spectrograph**  
   **Valeckas, Kostas**, Kadela, Arthur M., Viuho, Joonas K. M., Christensen, Lise B., Fynbo, Johan P. U., Andersen, Michael I., Sørensen, Anton N., Milvang-Jensen, Bo, and Heintz, Kasper E.  
   In *Software and Cyberinfrastructure for Astronomy IX* (SPIE Proceedings), Paper 14155-15, 2026.
-  [DOI](10.1117/12.3101466)
+  [DOI](https://doi.org/10.1117/12.3101466)
 
 
 ## Non-First Author Publications
+
+- **SN 2025aico: Early observations of a faint Type IIb supernova with a low-mass envelope**  
+  J.-W. Zhao, A. Pastorello, B. Kumar, Y.-Z. Cai, A. Dutta, D. K. Sahu, A. Reguitti, R. S. Teja, H. Das, T. J. Moriya, N. Pyykkinen, **K. Valeckas**, et al.  
+  *Astronomy & Astrophysics* **715**, A126 (2026).  
+  [DOI](https://doi.org/10.1051/0004-6361/202660675) · [arXiv:2607.10671](https://arxiv.org/abs/2607.10671)
 
 - **Phase-resolved optical spectroscopy of the rapidly varying white dwarf ZTF 1851+1714**  
   C. C. Pedersen, M. R. M. Knudsen, **K. Valeckas**, L. Izzo, T. M. Tauris, J. P. U. Fynbo  
@@ -36,18 +41,18 @@ nav_order: 2
   
   Paper 14149-160, 2026.
   
-  [DOI](10.1117/12.3105328)
+  [DOI](https://doi.org/10.1117/12.3105328)
 
 
 
 ## Preprints in Review
 
-- **SN 2025aico: Early observations of a faint Type IIb supernova with a low-mass envelope**  
-  J.-W. Zhao, A. Pastorello, B. Kumar, Y.-Z. Cai, A. Dutta, D. K. Sahu, A. Reguitti, R. S. Teja, H. Das, T. J. Moriya, N. Pyykkinen, **K. Valeckas**, et al.  
-  *arXiv e-prints* (2026).  
-  [arXiv:2607.10671](https://arxiv.org/abs/2607.10671) · [DOI](https://doi.org/10.48550/arXiv.2607.10671)
+- **A heterogeneous set of unusual quasars selected from astrometry and broad-band photometry**  
+  C. Cheng, **K. Valeckas**, L. Christensen, A. Henderson de la Fuente, L. Fuglsang, V. Vuolteenaho, N. Pyykkinen, R. H. Rasmussen, S. Bijavara Seshashayana, J. P. U. Fynbo  
+  *arXiv* (2026).  
+  [arXiv:2610.19838](https://arxiv.org/abs/2610.19838) · [DOI](https://doi.org/10.48550/arXiv.2610.19838)
 
-- **A remarkable Gaia-assisted discovery of a temporally varying, triple-lensed quasar at z = 2.67**  
+- **Spectroscopic characterization of a remarkable temporally varying, triple-lensed quasar at z = 2.67**  
   C. Lind-Thomsen, K. E. Heintz, A. Sneppen, **K. Valeckas**, S. Geier, J.-K. Krogager, J. Richard, J. P. U. Fynbo  
   *arXiv* (2025).  
   [arXiv:2512.10811](https://arxiv.org/abs/2512.10811) · [DOI](https://doi.org/10.48550/arXiv.2512.10811)
