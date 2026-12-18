@@ -13,15 +13,15 @@ horizontal: false
 
 ------
 
-### MUSE Astrometric Registration
+### musealign
 
 **Description**: A multi-method Python pipeline for the astrometric registration of astronomical images, currently configured for frames from the [MUSE](https://www.eso.org/sci/facilities/develop/instruments/muse.html) integral field spectrograph. It is designed for the cases where standard registration tools struggle: small fields of view, few or no point sources, and differences in PSF, observing conditions and instruments between the images being aligned. By combining several independent alignment methods with automated consistency checks, it runs fully automatically.
 
 **My Contribution**: I developed this pipeline under the ESO SSDF1-26C project, supervised by [Enrico Congiu](https://www.enricocongiu.com/).
 
-**Website**: <https://muse-astrometric-registration.readthedocs.io/en/latest/>
+**Website**: <https://musealign.readthedocs.io/en/latest/>
 
-**Code**: <https://github.com/KostasValeckas/muse_astrometric_registration>
+**Code**: <https://github.com/KostasValeckas/musealign>
 
 ------
 
